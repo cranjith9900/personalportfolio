@@ -16,10 +16,7 @@ export default function Intro() {
   const { setActiveSection, setTimeOfLastClick } = useActiveSectionContext();
   const { ref } = useSectionInView("Home", 0.5);
 
-  const words = [
-    "Software Engineer",
-    "Full Stack Engineer",
-  ];
+  const words = ["Software Engineer", "Full Stack Engineer"];
 
   return (
     <section
@@ -107,7 +104,11 @@ export default function Intro() {
           I&apos;m a{" "}
         </motion.span>
         <span className="font-bold">
-          <FlipWords className="text-violet-600 dark:text-violet-400" duration={2000} words={words} />
+          <FlipWords
+            className="text-violet-600 dark:text-violet-400"
+            duration={2000}
+            words={words}
+          />
         </span>{" "}
         <motion.span
           initial={{ opacity: 0 }}
@@ -115,7 +116,11 @@ export default function Intro() {
           transition={{ delay: 0.5 }}
         >
           with <span className="font-bold">2 years</span> of experience. I enjoy
-          building <span className="italic bg-gradient-to-r from-violet-600 to-fuchsia-600 dark:from-violet-400 dark:to-fuchsia-400 bg-clip-text text-transparent">impactful solutions</span>.
+          building{" "}
+          <span className="italic bg-gradient-to-r from-violet-600 to-fuchsia-600 dark:from-violet-400 dark:to-fuchsia-400 bg-clip-text text-transparent">
+            impactful solutions
+          </span>
+          .
         </motion.span>
       </motion.h1>
 
@@ -145,7 +150,7 @@ export default function Intro() {
 
         <a
           className="group glass-button px-7 py-4 flex items-center gap-2 rounded-full outline-none focus:scale-105 hover:scale-105 active:scale-100 transition-all duration-300 text-gray-800 dark:text-white hover:shadow-lg"
-          href="/SparshJainResume2024.pdf"
+          href="/C.RANJITH_Resume.pdf"
           download
         >
           Download CV
@@ -154,7 +159,7 @@ export default function Intro() {
 
         <div className="flex gap-3">
           <a
-            href="https://www.linkedin.com/in/sparsh-jain-54022319b/"
+            href="https://www.linkedin.com/in/c-ranjith/"
             target="_blank"
             className="group glass-button p-4 text-gray-700 dark:text-white flex items-center justify-center rounded-full focus:scale-110 hover:scale-110 active:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20"
           >
@@ -162,7 +167,7 @@ export default function Intro() {
           </a>
 
           <a
-            href="https://github.com/jainsparsh5"
+            href="https://github.com/cranjith9900/"
             target="_blank"
             className="group glass-button p-4 text-gray-700 dark:text-white flex items-center justify-center text-xl rounded-full focus:scale-110 hover:scale-110 active:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20"
           >
